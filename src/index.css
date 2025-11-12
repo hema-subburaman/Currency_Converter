@@ -12,7 +12,7 @@ body{
   align-items: center;
   justify-content: center;
   min-height: 100vh;
-  background: url("bg.png") #030728 no-repeat center;
+  background: #030728 url("/bg.png") no-repeat center/cover;
 }
 
 #root{
